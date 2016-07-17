@@ -76,7 +76,7 @@ Close current proxy using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_newHar( string $label=&#039;&#039; ): string
+BrowserMob::_newHar( string $label='' ): \Requests_Response
 ```
 
 Start new HAR using the PHPBrowserMobProxy_Client method
@@ -86,7 +86,7 @@ Start new HAR using the PHPBrowserMobProxy_Client method
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$label=&#039;&#039;` | **string** |  |
+| `$label=''` | **string** |  |
 
 
 
@@ -98,7 +98,7 @@ Start new HAR using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_newPage( string $label=&#039;&#039; ): string
+BrowserMob::_newPage( string $label='' ): \Requests_Response
 ```
 
 Start new HAR page using the PHPBrowserMobProxy_Client method
@@ -108,7 +108,7 @@ Start new HAR page using the PHPBrowserMobProxy_Client method
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$label=&#039;&#039;` | **string** |  |
+| `$label=''` | **string** |  |
 
 
 
@@ -120,7 +120,7 @@ Start new HAR page using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_blacklist( string $regexp, integer $status_code ): string
+BrowserMob::_blacklist( string $regexp, integer $status_code ): \Requests_Response
 ```
 
 Blacklist URLs using the PHPBrowserMobProxy_Client method
@@ -143,7 +143,7 @@ Blacklist URLs using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_whitelist( string $regexp, integer $status_code ): string
+BrowserMob::_whitelist( string $regexp, integer $status_code ): \Requests_Response
 ```
 
 Whitelist URLs using the PHPBrowserMobProxy_Client method
@@ -166,10 +166,10 @@ Whitelist URLs using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_basicAuth( string $domain, array&lt;mixed,string&gt; $options ): string
+BrowserMob::_basicAuth( string $domain, array<mixed,string> $options ): \Requests_Response
 ```
 
-Set HTTP authentication headersusing the PHPBrowserMobProxy_Client method
+Set HTTP authentication headers using the PHPBrowserMobProxy_Client method
 
 
 **Parameters:**
@@ -189,7 +189,7 @@ Set HTTP authentication headersusing the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_headers( array&lt;mixed,string&gt; $options ): string
+BrowserMob::_headers( array<mixed,string> $options ): \Requests_Response
 ```
 
 Override requests HTTP headers using the PHPBrowserMobProxy_Client method
@@ -211,7 +211,7 @@ Override requests HTTP headers using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_responseInterceptor( string $js ): string
+BrowserMob::_responseInterceptor( string $js ): \Requests_Response
 ```
 
 Intercept HTTP responses using the PHPBrowserMobProxy_Client method
@@ -233,7 +233,7 @@ Intercept HTTP responses using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_requestInterceptor( string $js ): string
+BrowserMob::_requestInterceptor( string $js ): \Requests_Response
 ```
 
 Intercept HTTP requests using the PHPBrowserMobProxy_Client method
@@ -255,7 +255,7 @@ Intercept HTTP requests using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_limits( array&lt;mixed,string&gt; $options ): \Codeception\Extension\Requests_Response
+BrowserMob::_limits( array<mixed,string> $options ): \Requests_Response
 ```
 
 Set proxy limits using the PHPBrowserMobProxy_Client method
@@ -277,7 +277,7 @@ Set proxy limits using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_timeouts( array&lt;mixed,string&gt; $options ): \Codeception\Extension\Requests_Response
+BrowserMob::_timeouts( array<mixed,string> $options ): \Requests_Response
 ```
 
 Set proxy timeouts using the PHPBrowserMobProxy_Client method
@@ -299,7 +299,7 @@ Set proxy timeouts using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_remapHosts( string $address, string $ip_address ): string
+BrowserMob::_remapHosts( string $address, string $ip_address ): \Requests_Response
 ```
 
 Map hosts to IP using the PHPBrowserMobProxy_Client method
@@ -322,7 +322,7 @@ Map hosts to IP using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_waitForTrafficToStop( integer $quiet_period, integer $timeout ): string
+BrowserMob::_waitForTrafficToStop( integer $quiet_period, integer $timeout ): \Requests_Response
 ```
 
 Wait for traffic before stopping proxy using the PHPBrowserMobProxy_Client method
@@ -345,7 +345,7 @@ Wait for traffic before stopping proxy using the PHPBrowserMobProxy_Client metho
 
 
 ```php
-BrowserMob::_clearDnsCache(  ): string
+BrowserMob::_clearDnsCache(  ): \Requests_Response
 ```
 
 Flux proxy DNS cache using the PHPBrowserMobProxy_Client method
@@ -361,7 +361,7 @@ Flux proxy DNS cache using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_rewriteUrl( string $match, string $replace ): string
+BrowserMob::_rewriteUrl( string $match, string $replace ): \Requests_Response
 ```
 
 Rewrite URLs using the PHPBrowserMobProxy_Client method
@@ -384,7 +384,7 @@ Rewrite URLs using the PHPBrowserMobProxy_Client method
 
 
 ```php
-BrowserMob::_retry( integer $retry_count ): string
+BrowserMob::_retry( integer $retry_count ): \Requests_Response
 ```
 
 Set proxy retries using the PHPBrowserMobProxy_Client method
@@ -426,7 +426,7 @@ Proxy port
 Open a new proxy on BrowserMobProxy
 
 ```php
-BrowserMob::openProxy( array&lt;mixed,mixed&gt;|null $capabilities = null ): integer
+BrowserMob::openProxy( array<mixed,mixed>|null $capabilities = null ): integer
 ```
 
 
@@ -436,7 +436,7 @@ BrowserMob::openProxy( array&lt;mixed,mixed&gt;|null $capabilities = null ): int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$capabilities` | **array<mixed,mixed>&#124;null** | Array of capabilities. Use extension configuration if null |
+| `$capabilities` | **array<mixed,mixed>\|null** | Array of capabilities. Use extension configuration if null |
 
 
 **Return Value:**
@@ -472,7 +472,7 @@ BrowserMob::closeProxy(  ): void
 Start to capture the HTTP archive
 
 ```php
-BrowserMob::startHar( string|null $label = &#039;&#039; ): boolean
+BrowserMob::startHar( string|null $label = '' ): boolean
 ```
 
 
@@ -482,7 +482,7 @@ BrowserMob::startHar( string|null $label = &#039;&#039; ): boolean
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$label` | **string&#124;null** | Title of first HAR page |
+| `$label` | **string\|null** | Title of first HAR page |
 
 
 **Return Value:**
@@ -498,7 +498,7 @@ Command status
 Add a new page to the HTTP archive
 
 ```php
-BrowserMob::addPage( string|null $label = &#039;&#039; ): boolean
+BrowserMob::addPage( string|null $label = '' ): boolean
 ```
 
 
@@ -508,7 +508,7 @@ BrowserMob::addPage( string|null $label = &#039;&#039; ): boolean
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$label` | **string&#124;null** | Title of new HAR page |
+| `$label` | **string\|null** | Title of new HAR page |
 
 
 **Return Value:**
@@ -524,7 +524,7 @@ Command status
 Get the HTTP archive captured
 
 ```php
-BrowserMob::getHar(  ): array&lt;mixed,mixed&gt;
+BrowserMob::getHar(  ): array<mixed,mixed>
 ```
 
 
