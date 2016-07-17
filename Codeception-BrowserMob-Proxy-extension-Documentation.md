@@ -446,7 +446,7 @@ Proxy port
 
 **See Also:**
 
-* \Codeception\Extension\__setProxyCapabilities 
+* BrowserMob::__setProxyCapabilities 
 
 ---
 
