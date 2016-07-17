@@ -426,7 +426,7 @@ Proxy port
 Open a new proxy on BrowserMobProxy
 
 ```php
-BrowserMob::openProxy( array<mixed,mixed>|null $capabilities = null ): integer
+BrowserMob::openProxy( array<mixed,mixed>|null, $capabilities = null ): integer
 ```
 
 
@@ -544,7 +544,7 @@ HTTP archive
 Override HTTP request headers
 
 ```php
-BrowserMob::setHeaders(  $headers ): boolean
+BrowserMob::setHeaders( array<string,string> $headers ): boolean
 ```
 
 
@@ -554,7 +554,7 @@ BrowserMob::setHeaders(  $headers ): boolean
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$headers` | **** |  |
+| `$headers` | **array<string,string>** |  |
 
 
 **Return Value:**
