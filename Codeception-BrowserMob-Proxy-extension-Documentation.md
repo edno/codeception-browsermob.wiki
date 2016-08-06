@@ -19,6 +19,7 @@
     * [_rewriteUrl](#_rewriteurl)
     * [_retry](#_retry)
     * [getProxyPort](#getproxyport)
+    * [setProxyPort](#setproxyport)
     * [openProxy](#openproxy)
     * [closeProxy](#closeproxy)
     * [startHar](#starthar)
@@ -410,12 +411,28 @@ BrowserMob::getProxyPort(  ): integer
 ```
 
 
-
-
-
 **Return Value:**
 
 Proxy port
+
+
+---
+
+### setProxyPort
+
+Set current proxy port to use on BrowserMobProxy
+
+```php
+BrowserMob::setProxyPort( integer $port ): integer
+```
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `$port` | **integer** | Proxy port |
+
 
 
 
